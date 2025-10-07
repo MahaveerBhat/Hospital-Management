@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../hospital_management"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
